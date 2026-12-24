@@ -7,7 +7,6 @@
   --velvet-accent: #a45c39;
   --velvet-line: #d9c4ac;
 }
-/* VELVET — обновлённая журнальная вёрстка */
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--velvet-cream);color:var(--velvet-text);font-family:Montserrat,Arial,sans-serif;font-size:14px}
@@ -179,9 +178,6 @@ form button{width:100%;margin-top:8px}
  .footer-up{margin-top:-28px}
  .footer-bottom span,.footer-bottom a{float:none;display:block;margin-top:8px}
 }
-
-
-/* Bootstrap 5: сетка и компоненты */
 nav.nav{display:flex;flex-wrap:wrap;gap:0}
 nav.nav .nav-link{display:inline-block;padding:0;margin-left:27px;color:#593d30;text-decoration:none;font-size:11px}
 nav.nav .nav-link:hover{color:#a75e38}
@@ -205,9 +201,6 @@ nav.nav .nav-link:hover{color:#a75e38}
   .feature-list .feature{width:auto}
   .review-list .review{width:auto}
 }
-
-
-/* Доступные фотографии: сохраняют пропорции, не растягиваются */
 .hero-photo,.about-photo,.story-photo,.recipe-image,.detail-photo{overflow:hidden;background:#d9b995}
 .hero-photo img,.about-photo img,.story-photo img,.recipe-image img,.detail-photo img{
   display:block;width:100%;height:100%;object-fit:cover;object-position:center;
@@ -244,9 +237,6 @@ nav.nav .nav-link:hover{color:#a75e38}
   .contacts-grid{display:block}
   .contacts-grid>div{padding:8px 0}
 }
-
-
-/* Финальная аккуратная компоновка VELVET */
 :root{--velvet-radius:18px}
 html{scroll-behavior:smooth}
 body{overflow-x:hidden;color:#42291f}
